@@ -1,4 +1,4 @@
-# video_thumbnail
+# video_thumbnail_plus
 
 This plugin generates image thumbnails from video files or URLs on both Android and iOS. It returns an image in memory or saves it as a file with customizable format, resolution, and quality.
 
